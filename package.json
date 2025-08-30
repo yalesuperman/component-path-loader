@@ -1,0 +1,11 @@
+{
+  "name": "component-path-loader",
+  "version": "1.0.0",
+  "description": "在以webpack作为脚手架的Vue或者React项目的开发环境中,将组件的路径自动添加到对应组件的HTML标签上,便于快速定位组件在项目结构中的位置",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
